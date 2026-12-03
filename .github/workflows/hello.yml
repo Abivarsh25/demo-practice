@@ -1,0 +1,20 @@
+name: Hello Workflow
+
+on:
+  push:                 # runs on every push
+  workflow_dispatch:    # adds a manual "Run workflow" button
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest      # GitHub's free Linux runner
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello Abinaya! Branch is ${{ github.ref_name }}"
+
+      - name: Show files and system info
+        run: |
+          ls -la
+          uname -a
