@@ -18,3 +18,7 @@ jobs:
         run: |
           ls -la
           uname -a
+
+      - name: Print date
+        run: date
+      
