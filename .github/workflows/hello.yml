@@ -20,5 +20,5 @@ jobs:
           uname -a
 
       - name: Print date
-        run: exit 1
+        run: date
       
